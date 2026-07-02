@@ -1,6 +1,6 @@
 # Carrefour MAF Scraper
 
-Extract structured data from [carrefouruae.com](https://carrefouruae.com) — Carrefour MAF domains such as carrefouruae.com across UAE, Saudi Arabia, Egypt, Qatar, Pakistan, Lebanon, Kenya, Georgia and Iraq. Outputs product price, availability, image URL, product URL, basket totals, incremental change status, notifications and structured JSON records.
+Extract structured data from [carrefouruae.com](https://carrefouruae.com) — Carrefour MAF domains such as carrefouruae.com across UAE, Saudi Arabia, Egypt, Qatar, Pakistan, Lebanon and Kenya. Outputs product price, availability, image URL, product URL, basket totals, incremental change status, notifications and structured JSON records.
 
 **[Carrefour MAF Scraper on Apify →](https://apify.com/blackfalcondata/carrefour-maf-scraper?fpr=1h3gvi)**
 
